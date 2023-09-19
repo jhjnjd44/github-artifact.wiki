@@ -1,1 +1,1 @@
-https://mirrors.edge.kernel.org/pub/linux/kernel/v4.x/linux-4.14.tar.xz
+https://oppozit.ru/download/book/Ural_Ekspluataciya_obslujivanie_remont_2008.pdf
