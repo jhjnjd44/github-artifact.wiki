@@ -1,1 +1,1 @@
-https://oppozit.ru/download/book/Ural_Ekspluataciya_obslujivanie_remont_2008.pdf
+https://cd2.holoiso.ru.eu.org/HoloISO_5.0.1_stable-20230823_f3bbb0d973_release-1-x86_64.iso
